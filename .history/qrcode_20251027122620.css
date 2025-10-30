@@ -1,0 +1,12 @@
+*body {
+  display: flex;
+  background-color: black;
+}
+
+.qrCode {
+  display: flex;
+}
+
+.img {
+  align-content: center;
+}

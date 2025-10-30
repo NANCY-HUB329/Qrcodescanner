@@ -1,0 +1,16 @@
+body{
+    display:flex;
+}
+
+.qrCodeContainer{
+   background-color: blueviolet;
+    align-items: center;
+}
+.qrCode{
+  
+
+}
+.img{
+    width: 10px;
+    height:10px;
+}

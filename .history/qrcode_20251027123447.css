@@ -1,0 +1,11 @@
+body {
+  background-color: black;
+}
+
+.qrCodeContainer {
+  display: flex;
+  align-content: center;
+}
+
+.img {
+}

@@ -1,0 +1,12 @@
+body {
+ 
+  background-color: black;
+}
+
+. {
+  display: flex;
+}
+
+.img {
+  align-content: center;
+}
